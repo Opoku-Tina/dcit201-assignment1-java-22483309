@@ -1,0 +1,17 @@
+=== Staff ===
+S001 - Akosua Owusu (Salaried): GHS 4500.00
+H002 - Kwame Asante (Hourly): GHS 4750.00
+C003 - Adjoa Darko (Commission): GHS 4500.00
+I004 - Yaw Mensah (Intern): GHS 1200.00
+
+Total payroll: GHS 14950.00
+
+=== Bonuses for first employee ===
+10% bonus: GHS 450.00
+15% bonus: GHS 675.00
+
+=== Descriptions ===
+Akosua Owusu is on a fixed amount.
+Kwame Asante worked 180.0 hours.
+Adjoa Darko sold GHS 50000.00.
+Yaw Mensah is on a fixed amount.

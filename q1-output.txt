@@ -1,0 +1,34 @@
+=== Valid deposit ===
+Deposit 1500.00: true
+=== Invalid deposit (negative) ===
+Deposit -200.00: false
+Deposit 0.00: false
+=== Withdrawal with wrong PIN ===
+Withdraw 100 with PIN 9999: false
+=== Successful withdrawal ===
+Withdraw 200 with PIN 1234: true
+=== Transfer between wallets ===
+Transfer 300 to Kofi: true
+Transfer to self: false
+Transfer to null: false
+=== Withdrawal larger than balance ===
+Withdraw 999999 with PIN 1234: false
+=== Withdrawal that breaks daily limit ===
+Deposit 6000 first: true
+Withdraw 4500 with PIN 1234: true
+Withdraw 100 more (would exceed limit): false
+=== PIN change ===
+Change PIN with wrong old PIN: false
+Change PIN with bad new PIN (length): false
+Change PIN correctly: true
+Withdraw using new PIN: false
+Withdraw using old PIN: false
+=== Invalid phone number caught ===
+Caught: Phone number must be 10 digits starting with 0
+Caught: Phone number must be 10 digits starting with 0
+Caught: PIN must contain only digits
+=== Final wallets ===
+Ama Mensah (024****567): GHS 2500.00
+Kofi Boateng (055****543): GHS 300.00
+Ama transactions: 5
+Kofi transactions: 1
